@@ -14,9 +14,9 @@
     "check:licenses": "node scripts/check-licenses.mjs"
   },
   "dependencies": {
-    "@betteroffice/agents": "0.3.0",
-    "@betteroffice/docx": "0.5.1",
-    "@betteroffice/pptx": "0.5.1",
-    "@betteroffice/xlsx": "0.5.1"
+    "@betteroffice/agents": "0.4.0",
+    "@betteroffice/docx": "0.6.1",
+    "@betteroffice/pptx": "0.6.1",
+    "@betteroffice/xlsx": "0.6.1"
   }
 }
